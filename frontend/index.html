@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Instructor Bot</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Chat Container -->
+  <div id="chat-container">
+    
+    <!-- Header -->
+    <header>
+      <span>🎓 Instructor Bot</span>
+      
+      <!-- Night Mode Toggle -->
+      <div class="toggle-wrapper">
+        <label class="switch">
+          <input type="checkbox" id="mode-toggle">
+          <span class="slider"></span>
+        </label>
+      </div>
+    </header>
+
+    <!-- Provider Dropdown -->
+    <div id="setup">
+      <label for="provider">Provider:</label>
+      <select id="provider">
+        <option value="google">Google</option>
+        <option value="openai">OpenAI</option>
+      </select>
+    </div>
+
+    <!-- Chat Messages -->
+    <div id="chat"></div>
+
+    <!-- Input Area -->
+    <div id="input-container">
+      <input id="user-input" type="text" placeholder="Type your message..." />
+      <button id="send-btn">Send</button>
+    </div>
+  </div>
+
+  <!-- Markdown Renderer -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

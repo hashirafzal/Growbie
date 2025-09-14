@@ -1,0 +1,16 @@
+{
+  "name": "growbie-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Growbie - AI Learning Companion",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --host=localhost",
+    "dev": "live-server --port=3000 --host=localhost"
+  },
+  "dependencies": {
+    "marked": "^4.0.0"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
